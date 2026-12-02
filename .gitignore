@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.local
+.vercel/
+docs/capturas/.perfil-*/
+docs/capturas/.perfis-temporarios/
+docs/capturas/.revisao-impressao*
+docs/capturas/home-claro-desktop.png
+docs/capturas/home-escuro-mobile.png
+docs/capturas/home-lighthouse.jpg
+docs/capturas/paquimetro-claro-mobile.png
